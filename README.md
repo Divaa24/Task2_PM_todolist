@@ -17,7 +17,7 @@ samples, guidance on mobile development, and a full API reference.
 
 # Simple To-Do App (Flutter)
 
-## Deskripsi
+# Deskripsi
 Aplikasi Flutter sederhana untuk mengelola daftar To-Do.  
 Fitur utama:
 - Menambah to-do
@@ -25,12 +25,12 @@ Fitur utama:
 - Menghapus to-do
 - Dua layar (`HomePage` dan `AddTodoPage`)
 
-## Tujuan
+# Tujuan
 - Memahami perbedaan `StatelessWidget` dan `StatefulWidget`.
 - Menerapkan `setState` untuk state management.
 - Membuat widget tree yang rapi dan mudah dibaca.
 
-## Widget Tree Singkat
+# Widget Tree Singkat
 
 MaterialApp
 └── HomePage (StatefulWidget)
@@ -39,13 +39,14 @@ MaterialApp
 └── FloatingActionButton → AddTodoPage
 
 
-## Pendekatan State Management
+# Pendekatan State Management
 - **`setState` (ephemeral/widget-local state)** digunakan untuk memperbarui daftar to-do.
 - Alasan: sederhana, bawaan Flutter, cocok untuk aplikasi kecil.
 
-## Screenshot / Rekaman
+# Screenshot / Rekaman
 1. ![homepage](image.png)
 2. ![Menambah To-do](image-1.png)
 3. ![Menandai sudah selesai](image-2.png)
 4. <video controls src="Simple To-Do App - Google Chrome 2025-09-07 12-46-27.mp4" title="Menghapus list"></video>
+  -> Testing menghapus list screenrecord (https://drive.google.com/drive/folders/1s1HgizqOwkkyFtrU-sDaJSDyYboyN0Bn?usp=sharing)
 
